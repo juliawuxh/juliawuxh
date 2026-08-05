@@ -1,1 +1,1 @@
-I work on machine learning and causal inference, and empirical public policy research, including China's digital governance and climate policy in Europe. When I'm not doing research or building things with code, I'm probably drinking coffee, reading, bouldering, or cooking.
+I work on machine learning and causal inference, and empirical public policy research, such as digital governance policies and climate policies. When I'm not doing research or building things with code, I'm probably drinking coffee, reading, bouldering, or cooking.
